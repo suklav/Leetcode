@@ -11,8 +11,6 @@ void dfs(int city, int n, int isConnected[MAX_CITIES][MAX_CITIES], int visited[M
     }
 }
 
-// Test comment
-
 int findCircleNum(int n, int isConnected[MAX_CITIES][MAX_CITIES]) {
     int provinces = 0;
     int visited[MAX_CITIES] = {0};
